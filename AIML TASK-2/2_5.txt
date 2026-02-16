@@ -1,0 +1,126 @@
+1. Sex vs Survived
+
+Inference:
+
+Females have a much higher survival rate than males.
+
+Visual evidence:
+
+Pairplot and count plots show more female survivors.
+
+Conclusion:
+Sex is a very important feature for predicting survival.
+
+2. Pclass vs Survived
+
+Inference:
+
+1st class passengers survived more.
+
+3rd class passengers survived less.
+
+Visual evidence:
+
+Boxplots and correlation matrix show survival decreases as class number increases.
+
+Conclusion:
+Higher class passengers had better survival chances.
+
+3. Fare Distribution
+
+Inference:
+
+Passengers who paid higher fare survived more.
+
+Fare has some extreme outliers.
+
+Visual evidence:
+
+Histogram shows right-skewed distribution.
+
+Boxplot shows many outliers.
+
+Conclusion:
+Fare is strongly related to survival.
+
+4. Age Distribution
+
+Inference:
+
+Most passengers are between age 20–40.
+
+Children had slightly higher survival rate.
+
+Visual evidence:
+
+Histogram shows peak around age 30.
+
+Boxplot shows some age outliers.
+
+Conclusion:
+Age has moderate impact on survival.
+
+5. SibSp (Number of siblings/spouses)
+
+Inference:
+
+Most passengers had 0 or 1 sibling/spouse.
+
+Large numbers are rare and appear as outliers.
+
+Visual evidence:
+
+Histogram concentrated at lower values.
+
+Conclusion:
+Small family size increases survival probability.
+
+6. Parch (Number of parents/children)
+
+Inference:
+
+Most passengers had 0 parents/children.
+
+Large values are rare.
+
+Visual evidence:
+
+Histogram and boxplot show skewed distribution.
+
+Conclusion:
+Family size has some influence on survival.
+
+7. Correlation Matrix Inference
+
+Strong correlations:
+
+Fare and Survival → Positive correlation
+
+Pclass and Survival → Negative correlation
+
+Pclass and Fare → Negative correlation
+
+Meaning:
+
+Higher fare → Higher survival
+
+Lower class number (1st class) → Higher survival
+
+8. Outlier Inference
+
+Outliers found in:
+
+Fare
+
+Age
+
+SibSp
+
+Parch
+
+Visual evidence:
+
+Boxplots show extreme values outside whiskers.
+
+Conclusion:
+Outliers should be removed to improve model performance.
